@@ -1,10 +1,12 @@
 {
-  "test_accuracy": 1.0,
-  "precision_class_1": 1.0,
-  "recall_class_1": 1.0,
-  "f1_class_1": 1.0,
-  "cv_mean_accuracy": 0.9842248062015504,
-  "cv_std": 0.0063016434403281646,
-  "tree_depth": 7,
-  "number_of_leaves": 19
+  "Model": "Decision Tree",
+  "Training Accuracy": 1.0,
+  "Test Accuracy": 1.0,
+  "Precision": 1.0,
+  "Recall": 1.0,
+  "F1-score": 1.0,
+  "CV Mean Accuracy": 0.9842248062015504,
+  "CV Standard Deviation": 0.0063016434403281646,
+  "Tree depth": 7,
+  "Leaves": 19
 }
