@@ -1,0 +1,3 @@
+Model,Training Accuracy,Test Accuracy,Precision,Recall,F1-score,CV Mean Accuracy,CV Standard Deviation
+KNN (K=2),1.0,1.0,1.0,1.0,1.0,0.9981438415159346,0.0022733307820585304
+Decision Tree,1.0,1.0,1.0,1.0,1.0,0.9842248062015504,0.0063016434403281646

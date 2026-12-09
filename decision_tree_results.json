@@ -1,0 +1,10 @@
+{
+  "test_accuracy": 1.0,
+  "precision_class_1": 1.0,
+  "recall_class_1": 1.0,
+  "f1_class_1": 1.0,
+  "cv_mean_accuracy": 0.9842248062015504,
+  "cv_std": 0.0063016434403281646,
+  "tree_depth": 7,
+  "number_of_leaves": 19
+}

@@ -1,2 +1,2 @@
-Model,K,Training Accuracy,Test Accuracy,Precision,Recall,F1-score,CV Mean Accuracy,CV Standard Deviation
-KNN,5,0.9981447124304267,1.0,1.0,1.0,1.0,0.9944315245478036,0.0034725879328537487
+Model,Best K,Test Accuracy,Precision,Recall,F1-score
+KNN,2,1.0,1.0,1.0,1.0
